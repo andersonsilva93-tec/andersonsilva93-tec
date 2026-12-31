@@ -51,10 +51,6 @@ Minha trajetória une manutenção elétrica, gestão de projetos, ensino e aná
 
 ## 🚀 Projetos em destaque
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
 ### 🌎 Dashboard de Meio Ambiente — Power BI
 
 Painel analítico de **18 páginas** no tema **Noite Amazônica 3D**, com navegação interativa, cruzamentos entre páginas e leitura territorial do Brasil por UF.
@@ -63,10 +59,9 @@ Painel analítico de **18 páginas** no tema **Noite Amazônica 3D**, com navega
 
 **Stack:** Power BI · Power Query · DAX · modelagem dimensional · visual customizado de mapa 3D
 
-➡️ [Ver o projeto](https://github.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi)
+➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi)**
 
-    </td>
-    <td width="50%" valign="top">
+---
 
 ### ✈️ Projeto E-175 — Grupo 7
 
@@ -74,11 +69,7 @@ Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-1
 
 **Foco:** engenharia de sistemas, simulação, certificação e apresentação técnica interativa.
 
-➡️ [Ver o site do projeto](https://projeto-e175grupo07.htmly.com.br/)
-
-    </td>
-  </tr>
-</table>
+➡️ **[Ver o site do projeto](https://projeto-e175grupo07.htmly.com.br/)**
 
 ---
 
