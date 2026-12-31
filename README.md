@@ -1,0 +1,123 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:06281f,50:0b4f3a,100:0ea5a4&text=Anderson%20Eduardo%20da%20Silva&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Engenheiro%20Pol%C3%ADmata%20%7C%20Data%20Science%2C%20IA%20e%20Analytics&descAlignY=58&descSize=18" width="100%" alt="Anderson Eduardo da Silva — Data Science, IA e Analytics" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=0EA5A4&center=true&vCenter=true&width=760&lines=Transformo+curiosidade+em+resultados;Power+BI+%7C+SQL+%7C+Python+%7C+Machine+Learning;Engenharia+%2B+Dados+%3D+decis%C3%B5es+melhores" alt="Transformo curiosidade em resultados" />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/anderson-eduardo-da-silva-tec/">
+  <img src="https://img.shields.io/badge/LinkedIn-Anderson%20Eduardo%20da%20Silva-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:anderson.silva.93@edu.unipar.br">
+  <img src="https://img.shields.io/badge/E--mail-anderson.silva.93%40edu.unipar.br-0b4f3a?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+</a>
+<img src="https://img.shields.io/badge/Brasil-Analytics%20%26%20IA-06281f?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Brasil" />
+
+</div>
+
+---
+
+## 👋 Sobre mim
+
+Sou **engenheiro polímata em transição para Data Science, Inteligência Artificial e Analytics**, com formação multidisciplinar em Engenharia Elétrica, Engenharia de Produção, Engenharia Civil e Agronomia — e mestrado em Inteligência Artificial em andamento na **Universidade de São Paulo (USP)**.
+
+Minha trajetória une manutenção elétrica, gestão de projetos, ensino e análise de dados. Hoje aplico essa visão de sistemas para construir soluções com **Power BI, SQL, Python e Machine Learning**, sempre partindo da pergunta de negócio: *qual decisão este dado precisa apoiar?*
+
+> Dashboard bonito sem modelo confiável é trabalho incompleto. Busco o equilíbrio entre design, modelagem correta, DAX validado e storytelling claro.
+
+---
+
+## 🧰 Stack principal
+
+<div align="center">
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Modelagem%20%26%20Medidas-0b4f3a?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power%20Query-ETL-0EA5A4?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+**Competências:** ETL com Power Query/M · modelagem dimensional (star schema) · DAX e inteligência de tempo · visualização e storytelling · automação em Python · análise exploratória · Machine Learning aplicado · gestão de projetos
+
+---
+
+## 🚀 Projetos em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🌎 Dashboard de Meio Ambiente — Power BI
+
+Painel analítico de **18 páginas** no tema **Noite Amazônica 3D**, com navegação interativa, cruzamentos entre páginas e leitura territorial do Brasil por UF.
+
+**Temas:** energia, água, emissões, descarbonização, cobertura, cartografia temática, mapeamento digital, dados NASA e MapBiomas e ambiente 3D.
+
+**Stack:** Power BI · Power Query · DAX · modelagem dimensional · visual customizado de mapa 3D
+
+➡️ [Ver o projeto](https://github.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi)
+
+    </td>
+    <td width="50%" valign="top">
+
+### ✈️ Projeto E-175 — Grupo 7
+
+Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-175, integrando aerodinâmica, CFD, digital twin, inteligência regulatória, protótipo em escala para verificação e validação e mitigação de riscos.
+
+**Foco:** engenharia de sistemas, simulação, certificação e apresentação técnica interativa.
+
+➡️ [Ver o site do projeto](https://projeto-e175grupo07.htmly.com.br/)
+
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎓 Formação
+
+| Instituição | Formação | Período |
+|---|---|---|
+| Universidade de São Paulo — USP | Mestrado em Inteligência Artificial | 2026–2028 |
+| Universidade Paranaense — UNIPAR | Bacharelado em Engenharia Agronômica | 2022–2026 |
+| Universidade Estadual do Centro-Oeste — UNICENTRO | Bacharelado em Engenharia Civil | 2013–2018 |
+| Universidade Estadual de Ponta Grossa — UEPG | Engenharia de Produção | 2013–2017 |
+| Universidade Tecnológica Federal do Paraná — UTFPR | Bacharelado em Engenharia Elétrica e Eletrônica | 2009–2013 |
+
+---
+
+## 📌 Como eu trabalho com dados
+
+1. **Negócio primeiro** — pergunta, decisão, KPI, fonte oficial e público antes do visual.
+2. **Dados confiáveis** — ETL rastreável, qualidade, conciliação e definição clara de grão.
+3. **Modelo correto** — star schema, relacionamentos simples e medidas reutilizáveis.
+4. **DAX validado** — cada medida conferida contra totais conhecidos e casos de borda.
+5. **Design que decide** — hierarquia visual, contraste, navegação orientada à investigação e conclusão no título.
+
+---
+
+## 🤝 Vamos conversar?
+
+Estou aberto a oportunidades e colaborações em **Data Science, Analytics, Business Intelligence e Inteligência Artificial aplicada à engenharia**.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/anderson-eduardo-da-silva-tec/">
+  <img src="https://img.shields.io/badge/Conectar%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Conectar no LinkedIn" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0ea5a4,50:0b4f3a,100:06281f&section=footer" width="100%" alt="" />
+
+*Transformo curiosidade em resultados.*
+
+</div>
