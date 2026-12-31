@@ -101,7 +101,7 @@ Case de portfólio com **dados fictícios/simulados**: painel de **23 páginas**
 
 ---
 
-### ✈️ Projeto E-175 — Grupo 7
+### ✈️ Projeto E-175 — Grupo 7 | Líder de Projeto: Anderson Eduardo da Silva
 
 Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-175, integrando aerodinâmica, CFD, digital twin, inteligência regulatória, protótipo em escala para verificação e validação e mitigação de riscos.
 
