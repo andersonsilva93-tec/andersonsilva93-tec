@@ -63,8 +63,6 @@ Painel analítico de **18 páginas** no tema **Noite Amazônica 3D**, com navega
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi)**
 
-➡️ **[Abrir no Power BI](https://app.powerbi.com/groups/me/reports/727e7ad6-04b2-47fb-b560-f731a95074ae)**
-
 ---
 
 ### 🦺 Acidentes de Trabalho — Brasil & Global
@@ -75,11 +73,11 @@ Painel de **56 páginas** de segurança do trabalho com bases oficiais brasileir
 
 **Stack:** Power BI · DAX (171 medidas) · modelagem dimensional (modelo estrela, 29 tabelas)
 
-<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-acidentes-trabalho-powerbi/main/images/capa.png" width="100%" alt="Capa do dashboard de Acidentes de Trabalho Brasil e Global" />
+<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-acidentes-trabalho-powerbi/main/images/funcionamento-video.gif" width="100%" alt="Capa do dashboard de Acidentes de Trabalho Brasil e Global" />
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-acidentes-trabalho-powerbi)**
 
-➡️ **[Abrir no Power BI](https://app.powerbi.com/groups/me/reports/74c3c825-56b8-400a-b10e-b6f197071368)**
+➡️ **[Abrir no Power BI](https://app.powerbi.com/view?r=eyJrIjoiNDM1MjU3M2ItMmFmNC00YmVhLWIwYTUtYTJjZDIxZWE3Njg4IiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
 
 ---
 
@@ -95,7 +93,7 @@ Relatório de **8 páginas** sobre a aviação civil brasileira de **2000 a 2024
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-anac-powerbi)**
 
-➡️ **[Abrir no Power BI](https://app.powerbi.com/groups/me/reports/dc5d0f3a-f246-4df3-b480-a250ebc53859)**
+➡️ **[Abrir no Power BI](https://app.powerbi.com/view?r=eyJrIjoiYjY5OTQyNmQtYzQ5OS00ODU1LThkZGYtN2MzZWJhY2Y0OTVjIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
 
 ---
 
@@ -111,7 +109,7 @@ Case de portfólio com **dados fictícios/simulados**: painel de **23 páginas**
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi)**
 
-➡️ **[Abrir no Power BI](https://app.powerbi.com/groups/me/reports/fc7f5e94-e5fd-4cb4-9ed1-fd53f1e2b113)**
+➡️ **[Abrir no Power BI](https://app.powerbi.com/view?r=eyJrIjoiZTYwODk4ZmYtMjEwMS00Y2M0LWIzNDUtMmM0NGQ4MTU1YmQxIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
 
 ---
 
@@ -122,6 +120,8 @@ Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-1
 **Foco:** engenharia de sistemas, simulação, certificação e apresentação técnica interativa.
 
 **Stack:** Aerodinâmica e CFD · modelo 3D · digital twin · inteligência regulatória · protótipo em escala
+
+A estrutura do projeto, a aeronave e os códigos dos simuladores foram desenvolvidos por **Anderson Eduardo da Silva**, líder de projeto, aplicados a estudos públicos e validados de instituições de prestígio. Dentro de cada estudo aplicado ao simulador consta a fonte do estudo, adaptado à aeronave desenvolvida por Anderson.
 
 <img src="https://raw.githubusercontent.com/andersonsilva93-tec/projeto-e175-grupo7/main/images/funcionamento-e175.gif" width="100%" alt="Capa do Projeto E-175 Grupo 7" />
 
@@ -182,4 +182,4 @@ Estou aberto a oportunidades e colaborações em **Data Science, Analytics, Busi
 
 ## 📄 Licença
 
-Licença do autor **Anderson Eduardo da Silva**. Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo permitida com atribuição, inclusive para uso comercial.
+Licença do autor **Anderson Eduardo da Silva**. Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo permitida com atribuição e autorização do autor, inclusive para uso comercial. Reprodução sem atribuição ou sem autorização do autor configura plágio e violação de direitos autorais, nos termos da Lei nº 9.610/1998.
