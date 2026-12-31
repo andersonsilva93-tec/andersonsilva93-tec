@@ -57,7 +57,7 @@ Painel analítico de **18 páginas** no tema **Noite Amazônica 3D**, com navega
 
 **Temas:** energia, água, emissões, descarbonização, cobertura, cartografia temática, mapeamento digital, dados NASA e MapBiomas e ambiente 3D.
 
-**Stack:** Power BI · Power Query · DAX · modelagem dimensional · visual customizado de mapa 3D
+**Stack:** Power BI · DAX · visual customizado de mapa 3D · cartografia temática · tema Noite Amazônica 3D
 
 <img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi/main/images/capa.png" width="100%" alt="Capa do Dashboard de Meio Ambiente — Planeta Órbita" />
 
@@ -71,6 +71,8 @@ Painel de **56 páginas** de segurança do trabalho com bases oficiais brasileir
 
 **Temas:** operação, tendências, Brasil por UF, comparação global, corpo e lesões, pessoas, empresa e documentos SST.
 
+**Stack:** Power BI · DAX (171 medidas) · modelagem dimensional (modelo estrela, 29 tabelas)
+
 <img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-acidentes-trabalho-powerbi/main/images/capa.png" width="100%" alt="Capa do dashboard de Acidentes de Trabalho Brasil e Global" />
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-acidentes-trabalho-powerbi)**
@@ -82,6 +84,8 @@ Painel de **56 páginas** de segurança do trabalho com bases oficiais brasileir
 Relatório de **8 páginas** sobre a aviação civil brasileira de **2000 a 2024**, com dados estatísticos da ANAC: passageiros, carga, decolagens, load factor e a recuperação pós-2020 medida contra 2019 — **121,4 milhões de passageiros em 2024, a 0,24% do patamar pré-pandemia**.
 
 **Temas:** visão executiva, evolução e operação, empresas, aeroportos e rotas, qualidade dos dados e mapa interativo.
+
+**Stack:** Power BI · DAX · modelagem analítica (FatoANAC) · dados estatísticos ANAC 2000–2024
 
 <img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-anac-powerbi/main/images/funcionamento-lento.gif" width="100%" alt="Capa do dashboard ANAC — Transporte aéreo brasileiro em dados" />
 
@@ -95,6 +99,8 @@ Case de portfólio com **dados fictícios/simulados**: painel de **23 páginas**
 
 **Temas:** confiabilidade, planejamento e OS, custos, estoque MRO, segurança e metodologia.
 
+**Stack:** Power BI · DAX · modelagem dimensional (modelo estrela v2)
+
 <img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi/main/images/funcionamento-lento.gif" width="100%" alt="Capa do Dashboard de PCM" />
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi)**
@@ -106,6 +112,8 @@ Case de portfólio com **dados fictícios/simulados**: painel de **23 páginas**
 Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-175, integrando aerodinâmica, CFD, digital twin, inteligência regulatória, protótipo em escala para verificação e validação e mitigação de riscos.
 
 **Foco:** engenharia de sistemas, simulação, certificação e apresentação técnica interativa.
+
+**Stack:** Aerodinâmica e CFD · modelo 3D · digital twin · inteligência regulatória · protótipo em escala
 
 <img src="https://raw.githubusercontent.com/andersonsilva93-tec/projeto-e175-grupo7/main/images/funcionamento-e175.gif" width="100%" alt="Capa do Projeto E-175 Grupo 7" />
 
