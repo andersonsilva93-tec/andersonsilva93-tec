@@ -20,7 +20,7 @@
 
 ## 👋 Sobre mim
 
-Sou **engenheiro polímata em transição para Data Science, Inteligência Artificial e Analytics**, com formação multidisciplinar em Engenharia Elétrica, Engenharia de Produção, Engenharia Civil e Agronomia — e mestrado em Inteligência Artificial em andamento na **Universidade de São Paulo (USP)**.
+Sou **engenheiro polímata em transição para Data Science, Inteligência Artificial e Analytics**, com formação em **Bacharelado, Engenharia de Software (GRAN)**, **Análise e Desenvolvimento de Sistemas (FASUL Educacional)**, **Curso Superior de Tecnologia (CST), Gestão comercial (Universidade Federal de Mato Grosso do Sul (UFMS))** e **Pós-graduação Lato Sensu - Especialização, Direito Digital, LGPD e Prática em Proteção de Dados (Faculdade i9 Educação)** — e atualmente **Pós-graduação Lato Sensu - MBA Executivo, Data Science, Inteligência Artificial e Analytics** em andamento na **Universidade de São Paulo**.
 
 Minha trajetória une manutenção elétrica, gestão de projetos, ensino e análise de dados. Hoje aplico essa visão de sistemas para construir soluções com **Power BI, SQL, Python e Machine Learning**, sempre partindo da pergunta de negócio: *qual decisão este dado precisa apoiar?*
 
