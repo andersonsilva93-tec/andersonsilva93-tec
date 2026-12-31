@@ -83,7 +83,7 @@ Relatório de **8 páginas** sobre a aviação civil brasileira de **2000 a 2024
 
 **Temas:** visão executiva, evolução e operação, empresas, aeroportos e rotas, qualidade dos dados e mapa interativo.
 
-<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-anac-powerbi/main/images/capa.png" width="100%" alt="Capa do dashboard ANAC — Transporte aéreo brasileiro em dados" />
+<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-anac-powerbi/main/images/funcionamento-lento.gif" width="100%" alt="Capa do dashboard ANAC — Transporte aéreo brasileiro em dados" />
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-anac-powerbi)**
 
@@ -95,7 +95,7 @@ Case de portfólio com **dados fictícios/simulados**: painel de **23 páginas**
 
 **Temas:** confiabilidade, planejamento e OS, custos, estoque MRO, segurança e metodologia.
 
-<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi/main/images/capa.png" width="100%" alt="Capa do Dashboard de PCM" />
+<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi/main/images/funcionamento-lento.gif" width="100%" alt="Capa do Dashboard de PCM" />
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi)**
 
