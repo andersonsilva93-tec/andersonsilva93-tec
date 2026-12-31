@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:06281f,50:0b4f3a,100:0ea5a4&text=Anderson%20Eduardo%20da%20Silva&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Engenheiro%20Pol%C3%ADmata%20%7C%20Data%20Science%2C%20IA%20e%20Analytics&descAlignY=60&descSize=18" width="100%" alt="Anderson Eduardo da Silva — Data Science, IA e Analytics" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:06281f,50:0b4f3a,100:0ea5a4&text=Anderson%20Eduardo%20da%20Silva&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Engenheiro%20Pol%C3%ADmata%20%7C%20Data%20Science%2C%20IA%20e%20Analytics&descAlignY=58&descSize=18" width="100%" alt="Anderson Eduardo da Silva — Data Science, IA e Analytics" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=0EA5A4&center=true&vCenter=true&width=760&lines=Transformo+curiosidade+em+resultados;Power+BI+%7C+SQL+%7C+Python+%7C+Machine+Learning;Engenharia+%2B+Dados+%3D+decis%C3%B5es+melhores" alt="Transformo curiosidade em resultados" />
 
@@ -39,7 +39,7 @@ Minha trajetória une manutenção elétrica, gestão de projetos, ensino e aná
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -67,7 +67,7 @@ Painel analítico de **18 páginas** no tema **Noite Amazônica 3D**, com navega
 
 ### 🦺 Acidentes de Trabalho — Brasil & Global
 
-Painel de **56 páginas** de segurança do trabalho com bases oficiais brasileiras e globais (SmartLab/MPT-OIT, AEAT/MPS, CAT/INSS, OIT/ILOSTAT, Eurostat), modo empresa com cruzamento CNAE e modelo documentado dentro do relatório: **modelo estrela com 29 tabelas, 5 dimensões, 20 fatos, 171 medidas DAX e 39 relacionamentos**.
+Painel de **56 páginas** de segurança do trabalho com bases oficiais brasileiras e globais (SmartLab/MPT-OIT, AEAT/MPS, CAT/INSS, OIT/ILOSTAT, Eurostat), modo empresa com cruzamento CNAE e modelo documentado dentro do relatório: **modelo estrela com 29 tabelas, 5 dimensões, 23 fatos, 171 medidas DAX e 39 relacionamentos**.
 
 **Temas:** operação, tendências, Brasil por UF, comparação global, corpo e lesões, pessoas, empresa e documentos SST.
 
@@ -118,6 +118,15 @@ Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-1
 | FASUL Educacional | Análise e Desenvolvimento de Sistemas | 2022 – set. de 2026 |
 | Universidade Federal de Mato Grosso do Sul (UFMS) | Curso Superior de Tecnologia (CST), Gestão comercial | 2024 – 2026 |
 | Faculdade i9 Educação | Pós-graduação Lato Sensu - Especialização, Direito Digital, LGPD e Prática em Proteção de Dados | ago. de 2024 – abr. de 2026 |
+
+### Formações e certificações de auditoria
+
+| Instituição emissora | Formação / certificação | Datas |
+|---|---|---|
+| Mastermind | Fellow of Management Systems Auditing - Selo profissional nível executivo | Verificação emitida em dez de 2025 · Expira em dez de 2028 |
+| Mastermind | ISO/IEC 27701:2025 Lead Auditor - Auditorias em Sistemas de Gestão de Privacidade da Informação (SGPI) | Verificação emitida em dez de 2025 · Expira em dez de 2028 |
+| Mastermind | ISO/IEC 27001:2022 Lead Auditor - Auditorias de Sistemas de Gestão de Segurança da Informação (SGSI) em nível global | Verificação emitida em dez de 2025 · Expira em dez de 2028 |
+| Mastermind | ISO/IEC 42001:2023 Lead Auditor - Auditorias de Sistemas de Gestão de Inteligência Artificial (SGIA) | Verificação emitida em dez de 2025 · Expira em dez de 2028 |
 
 ---
 
