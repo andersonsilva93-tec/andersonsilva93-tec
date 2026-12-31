@@ -93,7 +93,7 @@ Relatório de **8 páginas** sobre a aviação civil brasileira de **2000 a 2024
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-anac-powerbi)**
 
-➡️ **[Abrir no Power BI](https://app.powerbi.com/view?r=eyJrIjoiYjY5OTQyNmQtYzQ5OS00ODU1LThkZGYtN2MzZWJhY2Y0OTVjIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
+➡️ **[Abrir no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMTkxOTU2MDQtNzI0Yi00ZjNkLTgxYmQtMTIyZjdjNTU2MGJlIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
 
 ---
 
@@ -109,7 +109,7 @@ Case de portfólio com **dados fictícios/simulados**: painel de **23 páginas**
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi)**
 
-➡️ **[Abrir no Power BI](https://app.powerbi.com/view?r=eyJrIjoiZTYwODk4ZmYtMjEwMS00Y2M0LWIzNDUtMmM0NGQ4MTU1YmQxIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
+➡️ **[Abrir no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMWI0YjQzMjctMjcyOS00ODdiLTlmZTUtNTIxMDg2OTQzMTNjIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
 
 ---
 
