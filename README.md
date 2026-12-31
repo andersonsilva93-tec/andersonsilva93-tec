@@ -169,3 +169,9 @@ Estou aberto a oportunidades e colaborações em **Data Science, Analytics, Busi
 *Transformo curiosidade em resultados.*
 
 </div>
+
+---
+
+## 📄 Licença
+
+Licença do autor **Anderson Eduardo da Silva**. Projeto de portfólio publicado para apresentação do trabalho do autor. Reprodução do conteúdo permitida com atribuição, inclusive para uso comercial.
