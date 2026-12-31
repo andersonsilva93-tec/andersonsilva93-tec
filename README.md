@@ -22,7 +22,7 @@
 
 Sou **engenheiro polímata em transição para Data Science, Inteligência Artificial e Analytics**, com formação em Engenharia de Software, Análise e Desenvolvimento de Sistemas, Gestão Comercial e Direito Digital — e MBA Executivo em Data Science, Inteligência Artificial e Analytics em andamento na **Universidade de São Paulo (USP)**.
 
-Minha trajetória une manutenção elétrica, gestão de projetos, ensino e análise de dados. Hoje aplico essa visão de sistemas para construir soluções com **Power BI, SQL, Python e Machine Learning**, sempre partindo da pergunta de negócio: *qual decisão este dado precisa apoiar?*
+Minha trajetória une gestão de projetos, ensino e análise de dados. Hoje aplico essa visão de sistemas para construir soluções com **Power BI, SQL, Python e Machine Learning**, sempre partindo da pergunta de negócio: *qual decisão este dado precisa apoiar?*
 
 > Dashboard bonito sem modelo confiável é trabalho incompleto. Busco o equilíbrio entre design, modelagem correta, DAX validado e storytelling claro.
 
