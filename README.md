@@ -103,11 +103,11 @@ Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-1
 
 | Instituição | Formação | Período |
 |---|---|---|
-| Universidade de São Paulo — USP | Mestrado em Inteligência Artificial | 2026–2028 |
-| Universidade Paranaense — UNIPAR | Bacharelado em Engenharia Agronômica | 2022–2026 |
-| Universidade Estadual do Centro-Oeste — UNICENTRO | Bacharelado em Engenharia Civil | 2013–2018 |
-| Universidade Estadual de Ponta Grossa — UEPG | Engenharia de Produção | 2013–2017 |
-| Universidade Tecnológica Federal do Paraná — UTFPR | Bacharelado em Engenharia Elétrica e Eletrônica | 2009–2013 |
+| Universidade de São Paulo | Pós-graduação Lato Sensu - MBA Executivo, Data Science, Inteligência Artificial e Analytics | out. de 2026 – o momento |
+| GRAN | Bacharelado, Engenharia de Software | fev. de 2023 – jan. de 2027 |
+| FASUL Educacional | Análise e Desenvolvimento de Sistemas | 2022 – set. de 2026 |
+| Universidade Federal de Mato Grosso do Sul (UFMS) | Curso Superior de Tecnologia (CST), Gestão comercial | 2024 – 2026 |
+| Faculdade i9 Educação | Pós-graduação Lato Sensu - Especialização, Direito Digital, LGPD e Prática em Proteção de Dados | ago. de 2024 – abr. de 2026 |
 
 ---
 
