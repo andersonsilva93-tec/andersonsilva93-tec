@@ -107,7 +107,7 @@ Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-1
 
 **Foco:** engenharia de sistemas, simulação, certificação e apresentação técnica interativa.
 
-<img src="https://raw.githubusercontent.com/andersonsilva93-tec/projeto-e175-grupo7/main/images/certificacao-anac.png" width="100%" alt="Capa do Projeto E-175 Grupo 7" />
+<img src="https://raw.githubusercontent.com/andersonsilva93-tec/projeto-e175-grupo7/main/images/linkedin-vista-externa-frontal.png" width="100%" alt="Capa do Projeto E-175 Grupo 7" />
 
 ➡️ **[Ver a galeria no GitHub](https://github.com/andersonsilva93-tec/projeto-e175-grupo7)**
 
