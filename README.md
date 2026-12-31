@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:06281f,50:0b4f3a,100:0ea5a4&text=Anderson%20Eduardo%20da%20Silva&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Engenheiro%20Pol%C3%ADmata%20%7C%20Data%20Science%2C%20IA%20e%20Analytics&descAlignY=58&descSize=18" width="100%" alt="Anderson Eduardo da Silva — Data Science, IA e Analytics" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:06281f,50:0b4f3a,100:0ea5a4&text=Anderson%20Eduardo%20da%20Silva&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Engenheiro%20Pol%C3%ADmata%20%7C%20Data%20Science%2C%20IA%20e%20Analytics&descAlignY=60&descSize=18" width="100%" alt="Anderson Eduardo da Silva — Data Science, IA e Analytics" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=0EA5A4&center=true&vCenter=true&width=760&lines=Transformo+curiosidade+em+resultados;Power+BI+%7C+SQL+%7C+Python+%7C+Machine+Learning;Engenharia+%2B+Dados+%3D+decis%C3%B5es+melhores" alt="Transformo curiosidade em resultados" />
 
@@ -20,7 +20,7 @@
 
 ## 👋 Sobre mim
 
-Sou **engenheiro polímata em transição para Data Science, Inteligência Artificial e Analytics**, com formação em **Bacharelado, Engenharia de Software (GRAN)**, **Análise e Desenvolvimento de Sistemas (FASUL Educacional)**, **Curso Superior de Tecnologia (CST), Gestão comercial (Universidade Federal de Mato Grosso do Sul (UFMS))** e **Pós-graduação Lato Sensu - Especialização, Direito Digital, LGPD e Prática em Proteção de Dados (Faculdade i9 Educação)** — e atualmente **Pós-graduação Lato Sensu - MBA Executivo, Data Science, Inteligência Artificial e Analytics** em andamento na **Universidade de São Paulo**.
+Sou **engenheiro polímata em transição para Data Science, Inteligência Artificial e Analytics**, com formação em Engenharia de Software, Análise e Desenvolvimento de Sistemas, Gestão Comercial e Direito Digital — e MBA Executivo em Data Science, Inteligência Artificial e Analytics em andamento na **Universidade de São Paulo (USP)**.
 
 Minha trajetória une manutenção elétrica, gestão de projetos, ensino e análise de dados. Hoje aplico essa visão de sistemas para construir soluções com **Power BI, SQL, Python e Machine Learning**, sempre partindo da pergunta de negócio: *qual decisão este dado precisa apoiar?*
 
@@ -39,7 +39,7 @@ Minha trajetória une manutenção elétrica, gestão de projetos, ensino e aná
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -89,13 +89,23 @@ Relatório de **8 páginas** sobre a aviação civil brasileira de **2000 a 2024
 
 ---
 
+### 🔧 Dashboard de PCM — Planejamento e Controle de Manutenção
+
+Case de portfólio com **dados fictícios/simulados**: painel de **23 páginas** de PCM com OEE, disponibilidade, PMP, MTBF/MTTR, Pareto de ativos e causas, funil alarme → OS, simulador de PMP e custo por tonelada, em modelo estrela v2 com fatos em três grãos.
+
+**Temas:** confiabilidade, planejamento e OS, custos, estoque MRO, segurança e metodologia.
+
+<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi/main/images/capa.png" width="100%" alt="Capa do Dashboard de PCM" />
+
+➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi)**
+
+---
+
 ### ✈️ Projeto E-175 — Grupo 7
 
 Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-175, integrando aerodinâmica, CFD, digital twin, inteligência regulatória, protótipo em escala para verificação e validação e mitigação de riscos.
 
 **Foco:** engenharia de sistemas, simulação, certificação e apresentação técnica interativa.
-
-➡️ **[Ver o site do projeto](https://projeto-e175grupo07.htmly.com.br/)**
 
 ---
 
