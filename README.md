@@ -63,6 +63,8 @@ Painel analítico de **18 páginas** no tema **Noite Amazônica 3D**, com navega
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi)**
 
+➡️ **[Abrir no Power BI](https://app.powerbi.com/groups/me/reports/727e7ad6-04b2-47fb-b560-f731a95074ae)**
+
 ---
 
 ### 🦺 Acidentes de Trabalho — Brasil & Global
@@ -76,6 +78,8 @@ Painel de **56 páginas** de segurança do trabalho com bases oficiais brasileir
 <img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-acidentes-trabalho-powerbi/main/images/capa.png" width="100%" alt="Capa do dashboard de Acidentes de Trabalho Brasil e Global" />
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-acidentes-trabalho-powerbi)**
+
+➡️ **[Abrir no Power BI](https://app.powerbi.com/groups/me/reports/74c3c825-56b8-400a-b10e-b6f197071368)**
 
 ---
 
@@ -91,6 +95,8 @@ Relatório de **8 páginas** sobre a aviação civil brasileira de **2000 a 2024
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-anac-powerbi)**
 
+➡️ **[Abrir no Power BI](https://app.powerbi.com/groups/me/reports/dc5d0f3a-f246-4df3-b480-a250ebc53859)**
+
 ---
 
 ### 🔧 Dashboard de PCM — Planejamento e Controle de Manutenção
@@ -104,6 +110,8 @@ Case de portfólio com **dados fictícios/simulados**: painel de **23 páginas**
 <img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi/main/images/funcionamento-lento.gif" width="100%" alt="Capa do Dashboard de PCM" />
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi)**
+
+➡️ **[Abrir no Power BI](https://app.powerbi.com/groups/me/reports/fc7f5e94-e5fd-4cb4-9ed1-fd53f1e2b113)**
 
 ---
 
