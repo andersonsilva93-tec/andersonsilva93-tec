@@ -63,6 +63,30 @@ Painel analítico de **18 páginas** no tema **Noite Amazônica 3D**, com navega
 
 ---
 
+### 🦺 Acidentes de Trabalho — Brasil & Global
+
+Painel de **56 páginas** de segurança do trabalho com bases oficiais brasileiras e globais (SmartLab/MPT-OIT, AEAT/MPS, CAT/INSS, OIT/ILOSTAT, Eurostat), modo empresa com cruzamento CNAE e modelo documentado dentro do relatório: **modelo estrela com 29 tabelas, 5 dimensões, 20 fatos, 171 medidas DAX e 39 relacionamentos**.
+
+**Temas:** operação, tendências, Brasil por UF, comparação global, corpo e lesões, pessoas, empresa e documentos SST.
+
+<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-acidentes-trabalho-powerbi/main/images/capa.png" width="100%" alt="Capa do dashboard de Acidentes de Trabalho Brasil e Global" />
+
+➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-acidentes-trabalho-powerbi)**
+
+---
+
+### 🛫 Transporte Aéreo Brasileiro — Dashboard ANAC
+
+Relatório de **8 páginas** sobre a aviação civil brasileira de **2000 a 2024**, com dados estatísticos da ANAC: passageiros, carga, decolagens, load factor e a recuperação pós-2020 medida contra 2019 — **121,4 milhões de passageiros em 2024, a 0,24% do patamar pré-pandemia**.
+
+**Temas:** visão executiva, evolução e operação, empresas, aeroportos e rotas, qualidade dos dados e mapa interativo.
+
+<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-anac-powerbi/main/images/capa.png" width="100%" alt="Capa do dashboard ANAC — Transporte aéreo brasileiro em dados" />
+
+➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-anac-powerbi)**
+
+---
+
 ### ✈️ Projeto E-175 — Grupo 7
 
 Projeto final de especialização em Engenharia Aeronáutica sobre o Embraer E-175, integrando aerodinâmica, CFD, digital twin, inteligência regulatória, protótipo em escala para verificação e validação e mitigação de riscos.
