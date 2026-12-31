@@ -9,8 +9,8 @@
 <a href="https://www.linkedin.com/in/anderson-eduardo-da-silva-tec/">
   <img src="https://img.shields.io/badge/LinkedIn-Anderson%20Eduardo%20da%20Silva-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:anderson.silva.93@edu.unipar.br">
-  <img src="https://img.shields.io/badge/E--mail-anderson.silva.93%40edu.unipar.br-0b4f3a?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+<a href="mailto:eng.andersoneduardo@gmail.com">
+  <img src="https://img.shields.io/badge/E--mail-eng.andersoneduardo%40gmail.com-0b4f3a?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
 </a>
 <img src="https://img.shields.io/badge/Brasil-Analytics%20%26%20IA-06281f?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Brasil" />
 
@@ -20,7 +20,7 @@
 
 ## 👋 Sobre mim
 
-Sou **engenheiro em transição para Data Science, Inteligência Artificial e Analytics**, com formação em Engenharias, Análise e Desenvolvimento de Sistemas, Gestão Comercial — Atualmente faço MBA Executivo em Data Science, Inteligência Artificial e Analytics em andamento na **Universidade de São Paulo (USP)**.
+Sou **engenheiro polímata em transição para Data Science, Inteligência Artificial e Analytics**, com formação em Engenharia de Software, Análise e Desenvolvimento de Sistemas, Gestão Comercial e Direito Digital — e MBA Executivo em Data Science, Inteligência Artificial e Analytics em andamento na **Universidade de São Paulo (USP)**.
 
 Minha trajetória une gestão de projetos, ensino e análise de dados. Hoje aplico essa visão de sistemas para construir soluções com **Power BI, SQL, Python e Machine Learning**, sempre partindo da pergunta de negócio: *qual decisão este dado precisa apoiar?*
 
@@ -131,22 +131,39 @@ A estrutura do projeto, a aeronave e os códigos dos simuladores foram desenvolv
 
 ## 🎓 Formação
 
-| Instituição | Formação | Período |
-|---|---|---|
-| Universidade de São Paulo | Pós-graduação Lato Sensu - MBA Executivo, Data Science, Inteligência Artificial e Analytics | out. de 2026 – o momento |
-| GRAN | Bacharelado, Engenharia de Software | fev. de 2023 – jan. de 2027 |
-| FASUL Educacional | Análise e Desenvolvimento de Sistemas | 2022 – set. de 2026 |
-| Universidade Federal de Mato Grosso do Sul (UFMS) | Curso Superior de Tecnologia (CST), Gestão comercial | 2024 – 2026 |
-| Faculdade i9 Educação | Pós-graduação Lato Sensu - Especialização, Direito Digital, LGPD e Prática em Proteção de Dados | ago. de 2024 – abr. de 2026 |
+<img src="https://www.google.com/s2/favicons?domain=usp.br&sz=64" width="24" height="24" alt="Universidade de São Paulo" />
 
-### Formações e certificações de auditoria
+**🎓 Universidade de São Paulo** — Pós-graduação Lato Sensu - MBA Executivo, Data Science, Inteligência Artificial e Analytics · out. de 2026 – o momento
 
-| Instituição emissora | Formação / certificação | Datas |
-|---|---|---|
-| Mastermind | Fellow of Management Systems Auditing - Selo profissional nível executivo | Verificação emitida em dez de 2025 · Expira em dez de 2028 |
-| Mastermind | ISO/IEC 27701:2025 Lead Auditor - Auditorias em Sistemas de Gestão de Privacidade da Informação (SGPI) | Verificação emitida em dez de 2025 · Expira em dez de 2028 |
-| Mastermind | ISO/IEC 27001:2022 Lead Auditor - Auditorias de Sistemas de Gestão de Segurança da Informação (SGSI) em nível global | Verificação emitida em dez de 2025 · Expira em dez de 2028 |
-| Mastermind | ISO/IEC 42001:2023 Lead Auditor - Auditorias de Sistemas de Gestão de Inteligência Artificial (SGIA) | Verificação emitida em dez de 2025 · Expira em dez de 2028 |
+<img src="https://www.google.com/s2/favicons?domain=gran.com.br&sz=64" width="24" height="24" alt="GRAN" />
+
+**🎓 GRAN** — Bacharelado, Engenharia de Software · fev. de 2023 – jan. de 2027
+
+<img src="https://www.google.com/s2/favicons?domain=fasuleducacional.edu.br&sz=64" width="24" height="24" alt="FASUL Educacional" />
+
+**🎓 FASUL Educacional** — Análise e Desenvolvimento de Sistemas · 2022 – set. de 2026
+
+<img src="https://www.google.com/s2/favicons?domain=ufms.br&sz=64" width="24" height="24" alt="Universidade Federal de Mato Grosso do Sul (UFMS)" />
+
+**🎓 Universidade Federal de Mato Grosso do Sul (UFMS)** — Curso Superior de Tecnologia (CST), Gestão comercial · 2024 – 2026
+
+<img src="https://www.google.com/s2/favicons?domain=faculdade.i9educacao.edu.br&sz=64" width="24" height="24" alt="Faculdade i9 Educação" />
+
+**🎓 Faculdade i9 Educação** — Pós-graduação Lato Sensu - Especialização, Direito Digital, LGPD e Prática em Proteção de Dados · ago. de 2024 – abr. de 2026
+
+### 🛡️ Formações e certificações de auditoria
+
+🛡️ **Mastermind** — Fellow of Management Systems Auditing - Selo profissional nível executivo · Verificação emitida em dez de 2025 · Expira em dez de 2028 · [🏅 Ver badge](https://www.credly.com/badges/f74507a6-25e1-475b-9ca3-8f140465769c/public_url)
+
+🛡️ **Mastermind** — ISO/IEC 27701:2025 Lead Auditor - Auditorias em Sistemas de Gestão de Privacidade da Informação (SGPI) · Verificação emitida em dez de 2025 · Expira em dez de 2028 · [🏅 Ver badge](https://www.credly.com/badges/f7d5034e-9554-49e7-9aa0-d975155734d8)
+
+🛡️ **Mastermind** — ISO/IEC 27001:2022 Lead Auditor - Auditorias de Sistemas de Gestão de Segurança da Informação (SGSI) em nível global · Verificação emitida em dez de 2025 · Expira em dez de 2028 · [🏅 Ver badge](https://www.credly.com/badges/bbfc7644-c8b8-4ff7-8f62-2b12e1a90364/public_url)
+
+🛡️ **Mastermind** — ISO/IEC 42001:2023 Lead Auditor - Auditorias de Sistemas de Gestão de Inteligência Artificial (SGIA) · Verificação emitida em dez de 2025 · Expira em dez de 2028 · [🏅 Ver badge](https://www.credly.com/badges/9f24fcb2-bbbf-4b68-8c1d-741300191796/public_url)
+
+<img src="https://www.google.com/s2/favicons?domain=nasa.gov&sz=64" width="24" height="24" alt="NASA" />
+
+**🏅 National Aeronautics and Space Administration (NASA)** — NASA Open Science Essentials · set. de 2025 · [🏅 Ver badge](https://www.credly.com/badges/0142af56-bc22-4744-9c68-9ff46503465a/public_url)
 
 ---
 
