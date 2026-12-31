@@ -59,6 +59,8 @@ Painel analítico de **18 páginas** no tema **Noite Amazônica 3D**, com navega
 
 **Stack:** Power BI · Power Query · DAX · modelagem dimensional · visual customizado de mapa 3D
 
+<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi/main/images/capa.png" width="100%" alt="Capa do Dashboard de Meio Ambiente — Planeta Órbita" />
+
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi)**
 
 ---
