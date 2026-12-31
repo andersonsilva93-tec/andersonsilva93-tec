@@ -63,6 +63,8 @@ Painel analítico de **18 páginas** no tema **Noite Amazônica 3D**, com navega
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi)**
 
+➡️ **[Abrir no Power BI](https://app.powerbi.com/view?r=eyJrIjoiM2EyZWM3YmQtZmVlZS00ODQzLTk3OGYtY2UwNDI2NmZhYjI0IiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
+
 ---
 
 ### 🦺 Acidentes de Trabalho — Brasil & Global
