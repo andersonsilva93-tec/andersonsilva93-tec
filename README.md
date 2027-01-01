@@ -61,9 +61,9 @@ Painel analítico de **27 páginas** no tema **Noite Amazônica 3D**, com navega
 
 <img src="images/dashboard-meio-ambiente-demo.gif" width="100%" alt="GIF demonstrativo do Dashboard de Meio Ambiente, com foco na representação 3D do mapa" />  *Demonstração lenta do dashboard, com foco na representação 3D do mapa do Brasil — Ambiente 3D Integrado e Cartografia Temática, em 27 páginas no tema Noite Amazônica 3D.*
 
-➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi)**
+## [![Ver o projeto no GitHub](https://img.shields.io/badge/➡️_VER_O_PROJETO_NO_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi)
 
-➡️ **[Abrir no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMTQ3YmFmM2ItZDViMy00NGYwLTgxNmEtMjJjM2QyNDdhNmUwIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
+## [![Abrir no Power BI](https://img.shields.io/badge/➡️_ABRIR_NO_POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiMTQ3YmFmM2ItZDViMy00NGYwLTgxNmEtMjJjM2QyNDdhNmUwIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)
 
 ---
 
