@@ -141,7 +141,7 @@ Painel executivo de vendas sobre o **Superstore Dataset (Kaggle)**, com **9.994 
 
 <p align="center">  <a href="https://github.com/andersonsilva93-tec/dashboard-executivo-powerbi"><img src="images/botao-github.gif" alt="➡️ Ver o projeto no GitHub" width="420"></a><br>
 
-  <a href="https://app.powerbi.com/groups/me/reports/63936fe8-55f9-4044-8fc2-bb6bc9ebee6d/401c8a5c23e846fcb78d?experience=power-bi"><img src="images/botao-powerbi.gif" alt="➡️ Abrir no Power BI" width="420"></a></p>
+  <a href="https://app.powerbi.com/view?r=eyJrIjoiM2U4YmEwNjgtYTY0ZC00ZjJlLTk4OWMtN2FlODI2MmJjN2UzIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9"><img src="images/botao-powerbi.gif" alt="➡️ Abrir no Power BI" width="420"></a></p>
 
 ---
 
