@@ -127,7 +127,7 @@ A estrutura do projeto, a aeronave e os códigos dos simuladores foram desenvolv
 
 <img src="https://raw.githubusercontent.com/andersonsilva93-tec/projeto-e175-grupo7/main/images/funcionamento-e175.gif" width="100%" alt="Capa do Projeto E-175 Grupo 7" />
 
-➡️ **[Ver a galeria no GitHub](https://github.com/andersonsilva93-tec/projeto-e175-grupo7)**
+<p align="center"><a href="https://github.com/andersonsilva93-tec/projeto-e175-galeria-inspiracao"><img src="images/botao-github.gif" alt="➡️ Ver a galeria no GitHub" width="560"></a></p>
 
 ---
 
