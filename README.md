@@ -129,6 +129,16 @@ A estrutura do projeto, a aeronave e os códigos dos simuladores foram desenvolv
 
 <p align="center"><a href="https://github.com/andersonsilva93-tec/projeto-e175-grupo7"><img src="images/botao-github.gif" alt="➡️ Ver a galeria no GitHub" width="420"></a></p>
 
+### 📊 Dashboard Executivo — Vendas em Power BI
+
+Painel executivo de vendas sobre o **Superstore Dataset (Kaggle)**, com **9.994 vendas de 2014 a 2017**: receita de **US$ 2,30 milhões**, margem de **12,5%**, ticket médio de **US$ 458,61**, **5.009 pedidos** e crescimento de **+20,4% em 2017**.
+
+**Temas:** receita no tempo, participação por segmento, receita por categoria e top produtos.
+
+**Stack:** Power BI (PBIP/PBIR/TMDL) · DAX · Power Query · Python · Kaggle Superstore
+
+<p align="center">  <a href="https://github.com/andersonsilva93-tec/dashboard-executivo-powerbi"><img src="images/botao-github.gif" alt="➡️ Ver o projeto no GitHub" width="420"></a></p>
+
 ---
 
 ## 🎓 Formação
