@@ -53,13 +53,13 @@ Minha trajetória une gestão de projetos, ensino e análise de dados. Hoje apli
 
 ### 🌎 Dashboard de Meio Ambiente — Power BI
 
-Painel analítico de **18 páginas** no tema **Noite Amazônica 3D**, com navegação interativa, cruzamentos entre páginas e leitura territorial do Brasil por UF.
+Painel analítico de **27 páginas** no tema **Noite Amazônica 3D**, com navegação interativa, cruzamentos entre páginas e leitura territorial do Brasil por UF.
 
 **Temas:** energia, água, emissões, descarbonização, cobertura, cartografia temática, mapeamento digital, dados NASA e MapBiomas e ambiente 3D.
 
 **Stack:** Power BI · DAX · visual customizado de mapa 3D · cartografia temática · tema Noite Amazônica 3D
 
-<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi/main/images/capa.png" width="100%" alt="Capa do Dashboard de Meio Ambiente — Planeta Órbita" />
+<img src="images/dashboard-meio-ambiente-demo.gif" width="100%" alt="GIF demonstrativo do Dashboard de Meio Ambiente, com foco na representação 3D do mapa" />  *Demonstração lenta do dashboard, com foco na representação 3D do mapa do Brasil — Ambiente 3D Integrado e Cartografia Temática, em 27 páginas no tema Noite Amazônica 3D.*
 
 ➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi)**
 
