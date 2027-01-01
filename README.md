@@ -61,9 +61,9 @@ Painel analítico de **27 páginas** no tema **Noite Amazônica 3D**, com navega
 
 <img src="images/dashboard-meio-ambiente-demo.gif" width="100%" alt="GIF demonstrativo do Dashboard de Meio Ambiente, com foco na representação 3D do mapa" />  *Demonstração lenta do dashboard, com foco na representação 3D do mapa do Brasil — Ambiente 3D Integrado e Cartografia Temática, em 27 páginas no tema Noite Amazônica 3D.*
 
-## [![Ver o projeto no GitHub](https://img.shields.io/badge/➡️_VER_O_PROJETO_NO_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi)
+<p align="center">  <a href="https://github.com/andersonsilva93-tec/dashboard-meio-ambiente-powerbi"><img src="images/botao-github.gif" alt="➡️ Ver o projeto no GitHub" width="560"></a><br>
 
-## [![Abrir no Power BI](https://img.shields.io/badge/➡️_ABRIR_NO_POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiMTQ3YmFmM2ItZDViMy00NGYwLTgxNmEtMjJjM2QyNDdhNmUwIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)
+  <a href="https://app.powerbi.com/view?r=eyJrIjoiMTQ3YmFmM2ItZDViMy00NGYwLTgxNmEtMjJjM2QyNDdhNmUwIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9"><img src="images/botao-powerbi.gif" alt="➡️ Abrir no Power BI" width="560"></a></p>
 
 ---
 
@@ -77,9 +77,9 @@ Painel de **56 páginas** de segurança do trabalho com bases oficiais brasileir
 
 <img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-acidentes-trabalho-powerbi/main/images/funcionamento-video.gif" width="100%" alt="Capa do dashboard de Acidentes de Trabalho Brasil e Global" />
 
-➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-acidentes-trabalho-powerbi)**
+<p align="center">  <a href="https://github.com/andersonsilva93-tec/dashboard-acidentes-trabalho-powerbi"><img src="images/botao-github.gif" alt="➡️ Ver o projeto no GitHub" width="560"></a><br>
 
-➡️ **[Abrir no Power BI](https://app.powerbi.com/view?r=eyJrIjoiNDM1MjU3M2ItMmFmNC00YmVhLWIwYTUtYTJjZDIxZWE3Njg4IiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
+  <a href="https://app.powerbi.com/view?r=eyJrIjoiNDM1MjU3M2ItMmFmNC00YmVhLWIwYTUtYTJjZDIxZWE3Njg4IiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9"><img src="images/botao-powerbi.gif" alt="➡️ Abrir no Power BI" width="560"></a></p>
 
 ---
 
@@ -93,9 +93,9 @@ Relatório de **8 páginas** sobre a aviação civil brasileira de **2000 a 2024
 
 <img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-anac-powerbi/main/images/funcionamento-lento.gif" width="100%" alt="Capa do dashboard ANAC — Transporte aéreo brasileiro em dados" />
 
-➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-anac-powerbi)**
+<p align="center">  <a href="https://github.com/andersonsilva93-tec/dashboard-anac-powerbi"><img src="images/botao-github.gif" alt="➡️ Ver o projeto no GitHub" width="560"></a><br>
 
-➡️ **[Abrir no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMTkxOTU2MDQtNzI0Yi00ZjNkLTgxYmQtMTIyZjdjNTU2MGJlIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
+  <a href="https://app.powerbi.com/view?r=eyJrIjoiMTkxOTU2MDQtNzI0Yi00ZjNkLTgxYmQtMTIyZjdjNTU2MGJlIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9"><img src="images/botao-powerbi.gif" alt="➡️ Abrir no Power BI" width="560"></a></p>
 
 ---
 
@@ -109,9 +109,9 @@ Case de portfólio com **dados fictícios/simulados**: painel de **23 páginas**
 
 <img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi/main/images/funcionamento-lento.gif" width="100%" alt="Capa do Dashboard de PCM" />
 
-➡️ **[Ver o projeto no GitHub](https://github.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi)**
+<p align="center">  <a href="https://github.com/andersonsilva93-tec/dashboard-bello-pcm-powerbi"><img src="images/botao-github.gif" alt="➡️ Ver o projeto no GitHub" width="560"></a><br>
 
-➡️ **[Abrir no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMWI0YjQzMjctMjcyOS00ODdiLTlmZTUtNTIxMDg2OTQzMTNjIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9)**
+  <a href="https://app.powerbi.com/view?r=eyJrIjoiMWI0YjQzMjctMjcyOS00ODdiLTlmZTUtNTIxMDg2OTQzMTNjIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9"><img src="images/botao-powerbi.gif" alt="➡️ Abrir no Power BI" width="560"></a></p>
 
 ---
 
