@@ -159,6 +159,22 @@ Painel executivo e operacional da **ISO 22000:2018** para **todos os estabelecim
 
   <a href="https://app.powerbi.com/view?r=eyJrIjoiYzU5ZmRlYjMtMGUzYS00MWE5LTkzOTEtNTBhYTMyZWRlYmM3IiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9"><img src="images/botao-powerbi.gif" alt="➡️ Abrir no Power BI" width="420"></a></p>
 
+### 🏅 Dashboard ISO 9001 — SGQ em 12 setores
+
+Painel executivo e operacional da **ISO 9001:2015** para **12 setores** — indústria e manufatura, alimentos e bebidas, saúde e dispositivos médicos, automotivo, construção, logística, varejo, serviços, tecnologia, energia, farmacêutico e agronegócio. **Capa + 10 abas por cláusula**, score global de **74,0**, eficácia CAPA de **76,0%**, NPS **34**, **405 não conformidades abertas** e **4.341 recalls reais**, sobre **16.781 eventos (2022–2025)**: recalls reais CPSC e openFDA, com camada SGQ simulada declarada.
+
+**Temas:** contexto e liderança, planejamento e riscos, apoio e pessoas, operação e CEP, fornecedores, cliente e satisfação, avaliação de desempenho, melhoria e CAPA.
+
+**Stack:** Power BI (PBIP/PBIR/TMDL) · DAX (47 medidas) · Power Query · Python · dados reais (CPSC SaferProducts + openFDA)
+
+**Autor:** Anderson Eduardo da Silva — Engenheiro de Produção especialista em Supply Chain
+
+<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-iso9001-powerbi/main/images/funcionamento.gif" width="100%" alt="Funcionamento do Dashboard ISO 9001 — navegação pela capa e pelas 10 abas" />
+
+<p align="center">  <a href="https://github.com/andersonsilva93-tec/dashboard-iso9001-powerbi"><img src="images/botao-github.gif" alt="➡️ Ver o projeto no GitHub" width="420"></a><br>
+
+  <a href="https://app.powerbi.com/view?r=eyJrIjoiZjFmYTUzMGEtYWIwYS00YTAyLWJkNDItYmMzYjk1MDBiOTVhIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9"><img src="images/botao-powerbi.gif" alt="➡️ Abrir no Power BI" width="420"></a></p>
+
 ---
 
 ## 🎓 Formação
