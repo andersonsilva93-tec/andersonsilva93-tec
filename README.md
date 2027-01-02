@@ -143,6 +143,22 @@ Painel executivo de vendas sobre o **Superstore Dataset (Kaggle)**, com **9.994 
 
   <a href="https://app.powerbi.com/view?r=eyJrIjoiM2U4YmEwNjgtYTY0ZC00ZjJlLTk4OWMtN2FlODI2MmJjN2UzIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9"><img src="images/botao-powerbi.gif" alt="➡️ Abrir no Power BI" width="420"></a></p>
 
+### 🛡️ Dashboard ISO 22000 — SGSA e HACCP em 12 ramos de alimentos
+
+Painel executivo e operacional da **ISO 22000:2018** para **todos os estabelecimentos da cadeia alimentícia** — indústria, food service, panificação, laticínios e frigoríficos, hortifrúti, bebidas, suplementos, catering institucional, delivery e produção primária. **Capa + 10 abas por cláusula**, score global de **81,6**, conformidade de **77,5%**, **98 não conformidades abertas** e **1.920 recalls**, sobre **16.100 eventos (2022–2025)**: inspeções reais de Chicago e recalls reais do openFDA, com camada SGSA simulada declarada.
+
+**Temas:** contexto e liderança, planejamento e riscos, PRPs e boas práticas, HACCP/PCC, verificação e melhoria, fornecedores e rastreabilidade, pessoas e cultura de segurança de alimentos, analytics.
+
+**Stack:** Power BI (PBIP/PBIR/TMDL) · DAX (47 medidas) · Power Query · Python · dados reais (Chicago Food Inspections + openFDA)
+
+**Autor:** Anderson Eduardo da Silva — Engenheiro Químico e de Alimentos · Auditor RAC
+
+<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-iso22000-powerbi/main/images/funcionamento.gif" width="100%" alt="Funcionamento do Dashboard ISO 22000 — navegação pela capa e pelas 10 abas" />
+
+<p align="center">  <a href="https://github.com/andersonsilva93-tec/dashboard-iso22000-powerbi"><img src="images/botao-github.gif" alt="➡️ Ver o projeto no GitHub" width="420"></a><br>
+
+  <a href="https://app.powerbi.com/view?r=eyJrIjoiYzU5ZmRlYjMtMGUzYS00MWE5LTkzOTEtNTBhYTMyZWRlYmM3IiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9"><img src="images/botao-powerbi.gif" alt="➡️ Abrir no Power BI" width="420"></a></p>
+
 ---
 
 ## 🎓 Formação
