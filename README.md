@@ -54,7 +54,6 @@ Minha trajetória une gestão de projetos, ensino e análise de dados. Hoje apli
 
 **Competências:** ETL com Power Query/M · modelagem dimensional (star schema) · DAX e inteligência de tempo · visualização e storytelling · automação em Python · análise exploratória · Machine Learning aplicado · gestão de projetos
 
-**Engenharias e formações:** Engenharia Química · Engenharia Civil · Biotecnologia · Engenharia de Alimentos · Auditor RAC · Engenharia de Produção · Engenharia Ambiental e Sanitária · Engenharia de Segurança do Trabalho · Engenharia de Sistemas · Dados e Software
 
 ---
 
