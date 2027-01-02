@@ -195,6 +195,24 @@ Painel executivo e operacional da **ISO 14001:2015** para **12 setores** — ind
 
 ---
 
+### ⛑️ Dashboard ISO 45001 — SGSSO em 12 setores
+
+Painel executivo e operacional da **ISO 45001:2018** para **12 setores** — indústria, alimentos, químico, mineração, energia, construção, logística, agronegócio, saúde, varejo, saneamento e serviços. **Capa + 10 abas por cláusula**, score global de **78,7**, eficácia CAPA de **81,6%**, exames válidos de **90,7%**, **261 não conformidades abertas** e **4.000 CAT reais**, sobre **15.900 eventos (2022–2025)**: CAT reais do INSS, com camada SGSSO simulada declarada.
+
+**Temas:** contexto e liderança, planejamento e riscos, apoio e competência, operação e controles, incidentes e emergências, saúde ocupacional e ergonomia, avaliação de desempenho, melhoria e CAPA.
+
+**Stack:** Power BI (PBIP/PBIR/TMDL) · DAX (47 medidas) · Power Query · Python · dados reais (CAT/INSS)
+
+**Autor:** Anderson Eduardo da Silva — Engenheiro de Segurança do Trabalho com ênfase em Incêndio/Pânico e Radiação
+
+<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-iso45001-powerbi/main/images/funcionamento.gif" width="100%" alt="Funcionamento do Dashboard ISO 45001 — navegação pela capa e pelas 10 abas" />
+
+<p align="center">  <a href="https://github.com/andersonsilva93-tec/dashboard-iso45001-powerbi"><img src="images/botao-github.gif" alt="➡️ Ver o projeto no GitHub" width="420"></a><br>
+
+  <a href="https://app.powerbi.com/view?r=eyJrIjoiYmZhNTcxMGMtOThkNy00YTNjLWJmYWMtYzk4M2IyYjdkODgzIiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9"><img src="images/botao-powerbi.gif" alt="➡️ Abrir no Power BI" width="420"></a></p>
+
+---
+
 ## 🎓 Formação
 
 <img src="https://www.google.com/s2/favicons?domain=usp.br&sz=64" width="24" height="24" alt="Universidade de São Paulo" />
