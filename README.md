@@ -42,10 +42,19 @@ Minha trajetória une gestão de projetos, ensino e análise de dados. Hoje apli
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![WebGL](https://img.shields.io/badge/WebGL%20%2F%203D%20no%20navegador-990000?style=for-the-badge&logo=webgl&logoColor=white)
+![Modelo 3D GLB](https://img.shields.io/badge/Modelo%203D%20em%20GLB-0b3560?style=for-the-badge)
 
 </div>
 
+**Também na stack:** programação web e 3D interativo · estruturas e sistemas de aeronave · aerodinâmica e estudos CFD · UX e design de interação · performance mobile · liderança em projetos técnicos · persistência com padrão · arquitetura de software · modelagem e malhas 3D · gestão de requisitos · Python · HTML · CSS · JavaScript · modelo 3D em GLB · WebGL / renderização 3D no navegador
+
 **Competências:** ETL com Power Query/M · modelagem dimensional (star schema) · DAX e inteligência de tempo · visualização e storytelling · automação em Python · análise exploratória · Machine Learning aplicado · gestão de projetos
+
+**Engenharias e formações:** Engenharia Química · Engenharia Civil · Biotecnologia · Engenharia de Alimentos · Auditor RAC · Engenharia de Produção · Engenharia Ambiental e Sanitária · Engenharia de Segurança do Trabalho · Engenharia de Sistemas · Dados e Software
 
 ---
 
