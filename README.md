@@ -177,6 +177,24 @@ Painel executivo e operacional da **ISO 9001:2015** para **12 setores** — ind�
 
 ---
 
+### 🌍 Dashboard ISO 14001 — SGA em 12 setores
+
+Painel executivo e operacional da **ISO 14001:2015** para **12 setores** — indústria, alimentos, químico, mineração, energia, construção, logística, agronegócio, saúde, varejo, saneamento e serviços. **Capa + 10 abas por cláusula**, score global de **76,3**, eficácia CAPA de **79,1%**, reciclagem de **61,3%**, **327 não conformidades abertas** e **4.000 eventos reais**, sobre **15.900 eventos (2022–2025)**: dados reais EPA TRI e IBAMA, com camada SGA simulada declarada.
+
+**Temas:** contexto e liderança, planejamento e riscos, apoio e pessoas, operação, emissões/água/resíduos, fornecedores e ciclo de vida, avaliação de desempenho, melhoria e CAPA.
+
+**Stack:** Power BI (PBIP/PBIR/TMDL) · DAX (47 medidas) · Power Query · Python · dados reais (EPA TRI + IBAMA)
+
+**Autor:** Anderson Eduardo da Silva — Engenheiro Ambiental e Sanitarista · Gestor Ambiental
+
+<img src="https://raw.githubusercontent.com/andersonsilva93-tec/dashboard-iso14001-powerbi/main/images/funcionamento.gif" width="100%" alt="Funcionamento do Dashboard ISO 14001 — navegação pela capa e pelas 10 abas" />
+
+<p align="center">  <a href="https://github.com/andersonsilva93-tec/dashboard-iso14001-powerbi"><img src="images/botao-github.gif" alt="➡️ Ver o projeto no GitHub" width="420"></a><br>
+
+  <a href="https://app.powerbi.com/view?r=eyJrIjoiZmNkZWVkYTYtNzc0YS00MzljLWFhMmItMGI4YmIxNGI0YTc3IiwidCI6ImExNDk1MDI5LThjYjAtNGM3YS1hNWVjLWE3OTQ1NTRlODQzMCJ9"><img src="images/botao-powerbi.gif" alt="➡️ Abrir no Power BI" width="420"></a></p>
+
+---
+
 ## 🎓 Formação
 
 <img src="https://www.google.com/s2/favicons?domain=usp.br&sz=64" width="24" height="24" alt="Universidade de São Paulo" />
