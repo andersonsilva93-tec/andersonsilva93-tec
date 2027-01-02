@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:06281f,50:0b4f3a,100:0ea5a4&text=Anderson%20Eduardo%20da%20Silva&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Engenheiro%20Pol%C3%ADmata%20%7C%20Data%20Science%2C%20IA%20e%20Analytics&descAlignY=58&descSize=18" width="100%" alt="Anderson Eduardo da Silva — Data Science, IA e Analytics" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:06281f,50:0b4f3a,100:0ea5a4&text=Anderson%20Eduardo%20da%20Silva&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Data%20Science%2C%20IA%20e%20Analytics&descAlignY=58&descSize=18" width="100%" alt="Anderson Eduardo da Silva — Data Science, IA e Analytics" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=0EA5A4&center=true&vCenter=true&width=760&lines=Transformo+curiosidade+em+resultados;Power+BI+%7C+SQL+%7C+Python+%7C+Machine+Learning;Engenharia+%2B+Dados+%3D+decis%C3%B5es+melhores" alt="Transformo curiosidade em resultados" />
 
