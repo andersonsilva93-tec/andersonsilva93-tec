@@ -54,6 +54,8 @@ Minha trajetória une gestão de projetos, ensino e análise de dados. Hoje apli
 
 **Competências:** ETL com Power Query/M · modelagem dimensional (star schema) · DAX e inteligência de tempo · visualização e storytelling · automação em Python · análise exploratória · Machine Learning aplicado · gestão de projetos
 
+**Engenharias e formações:** Auditor RAC
+
 
 ---
 
