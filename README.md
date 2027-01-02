@@ -52,9 +52,8 @@ Minha trajetória une gestão de projetos, ensino e análise de dados. Hoje apli
 
 **Também na stack:** programação web e 3D interativo · estruturas e sistemas de aeronave · aerodinâmica e estudos CFD · UX e design de interação · performance mobile · liderança em projetos técnicos · persistência com padrão · arquitetura de software · modelagem e malhas 3D · gestão de requisitos · Python · HTML · CSS · JavaScript · modelo 3D em GLB · WebGL / renderização 3D no navegador
 
-**Competências:** ETL com Power Query/M · modelagem dimensional (star schema) · DAX e inteligência de tempo · visualização e storytelling · automação em Python · análise exploratória · Machine Learning aplicado · gestão de projetos
+**Competências:** ETL com Power Query/M · modelagem dimensional (star schema) · DAX e inteligência de tempo · visualização e storytelling · automação em Python · análise exploratória · Machine Learning aplicado · gestão de projetos · Auditor RAC
 
-**Engenharias e formações:** Auditor RAC
 
 
 ---
