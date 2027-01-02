@@ -20,7 +20,7 @@
 
 ## 👋 Sobre mim
 
-Sou **engenheiro polímata em transição para Data Science, Inteligência Artificial e Analytics**, com formação em Engenharia de Software, Análise e Desenvolvimento de Sistemas, Gestão Comercial e Direito Digital — e MBA Executivo em Data Science, Inteligência Artificial e Analytics em andamento na **Universidade de São Paulo (USP)**.
+Sou **engenheiro em transição para Data Science, Inteligência Artificial e Analytics**, com formação em Engenharias, Análise e Desenvolvimento de Sistemas, Gestão Comercial entre outras áreas de nível superior — recentemente faço MBA Executivo em Data Science, Inteligência Artificial e Analytics em andamento na **Universidade de São Paulo (USP)**.
 
 Minha trajetória une gestão de projetos, ensino e análise de dados. Hoje aplico essa visão de sistemas para construir soluções com **Power BI, SQL, Python e Machine Learning**, sempre partindo da pergunta de negócio: *qual decisão este dado precisa apoiar?*
 
